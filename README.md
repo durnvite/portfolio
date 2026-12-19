@@ -1,6 +1,6 @@
 # Portfolio: Local AI, DevOps & Edge Infrastructure
 
-> **Inżynier:** Damian  
+> **Imię:** Damian  
 > **Lokalizacja:** Bydgoszcz, Polska  
 > **Główne specjalizacje:** Architektura Local AI & LLM Inference, DevOps & Self-hosted Homelab, Systemy Agentowe (Multi-Agent Systems), Pipeline'y Danych & Scraping E-commerce.
 
